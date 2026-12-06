@@ -1,0 +1,9 @@
+{
+  "appId": "com.tesca.maintenance",
+  "appName": "TESCA MAINTENANCE",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
